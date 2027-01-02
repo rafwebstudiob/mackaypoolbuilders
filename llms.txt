@@ -14,6 +14,7 @@ Mackay Pool Builders (https://mackaypoolbuilders.com.au/) is a free referral and
 - https://mackaypoolbuilders.com.au/ — Homepage and quote form
 - https://mackaypoolbuilders.com.au/pool-types/ — Pool types
 - https://mackaypoolbuilders.com.au/pool-costs/ — Pool costs
+- https://mackaypoolbuilders.com.au/pool-cost-calculator/ — Pool cost calculator: estimated price range from published Australian cost guides (estimate only)
 - https://mackaypoolbuilders.com.au/qld-pool-fencing-approvals/ — QLD fencing & approvals
 - https://mackaypoolbuilders.com.au/pool-builders-andergrove/ — Pool builders in Andergrove
 - https://mackaypoolbuilders.com.au/pool-builders-beaconsfield/ — Pool builders in Beaconsfield
